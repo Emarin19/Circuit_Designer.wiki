@@ -10,3 +10,8 @@ Historias de usuario
 8. Yo como cliente quiero guardar el diagrama lógico creado para poder abrirlo y seguir trabajando en él.
 9. Yo como cliente quiero tener la opción de almacemar todo el diagrama creado como una sola compuerta y tener la opción de arrastrarla y soltarla como si fuera una compuerta básica. Esto con el objetivo de reutilizar diagramas previamente creados.
 10. Yo como cliente quiero crear diagramas lógicos en una interfaz sencilla y fácil de trabajar para no tener dificultades a la hora de crear nuevos diagramas o seguir trabajando con los mismos.
+
+
+Features
+
+GUI (10)
