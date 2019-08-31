@@ -1,1 +1,3 @@
-Simular circuitos
+CircuitDesigner es un proyecto para el curso de Algoritmos y Estructura de Datos I. El programa es una aplicación de escritorio que permite la edición de diagramas lógicos apartir de compuertas lógicas (AND, OR, NOT, NAND, NOR, entre otras). Dichas compuertas son integradas por el programa o pueden ser creadas por el usuario.
+
+La aplicación permite al usuario arrastrar y conectar las compuertas disponibles. La salida de una  compuerta se puede convertir en la entrada de otra. Es decir, las compuertas se pueden interconectar entre  sí. Las entradas se etiquetan con una i<número> y las salidas con una o<número>. Una vez terminado, el programa debe ser capaz de realizar la simulación de la/s salida/s para una determinada cantidad de entradas (el usuario debe insertar los valores de las entradas); ademas, el sistema podrá calcular la tabla de verdad del  circuito y decir cuál sería el resultado que enviará con determinadas entradas.  
