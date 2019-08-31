@@ -1,1 +1,0 @@
-yo como empleado
