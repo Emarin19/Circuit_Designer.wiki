@@ -1,3 +1,3 @@
 ## Algorítmos Estructura de Datos I
 
-Circuit_Designer
+Proyecto Circuit_Designer
